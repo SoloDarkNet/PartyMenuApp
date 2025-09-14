@@ -1,0 +1,64 @@
+.toggle-btn {
+  background-color: transparent;
+  border: 1px solid rgb(228, 223, 223);
+  border-radius: 99px;
+  width: 70px;
+  height: 38px;
+  padding: 10px;
+  transition: background-color 0.1s ease, border-color 0.2s ease;
+  box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.748);
+}
+.thumb {
+  background-color: rgb(248, 250, 249);
+  color: #218838;
+  border: 2px solid #218838;
+  border-radius: 4px;
+  padding: 9px;
+  cursor: pointer;
+  font-weight: bold;
+  height: 11px;
+  width: 10px;
+}
+.circle {
+  width: 13px;
+  height: 13px;
+  background-color: green;
+  border-radius: 50%;
+  margin-top: -8px;
+  margin-left: -6px;
+}
+.button-container {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+.thumb-red {
+  background-color: rgb(248, 250, 249);
+  color: #97371d;
+  border: 2px solid red;
+  border-radius: 4px;
+  padding: 9px;
+  cursor: pointer;
+  font-weight: bold;
+  height: 11px;
+  width: 10px;
+}
+.circle-red {
+  width: 13px;
+  height: 13px;
+  background-color: red;
+  border-radius: 50%;
+  margin-top: -8px;
+  margin-left: -6px;
+}
+.border {
+  padding: 5px 13px;
+  border-radius: 5px;
+  background-color: rgb(239, 238, 238);
+  margin-top: -10px;
+  margin-left: 10.5px;
+  border-color: none;
+}
+.toggle-container {
+  margin-left: -10px;
+}
